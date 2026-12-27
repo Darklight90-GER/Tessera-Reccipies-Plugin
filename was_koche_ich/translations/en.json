@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "name": "English"
+  },
+  "screen": {
+    "title": "What to cook?",
+    "none": "Nothing fits",
+    "roll": "Roll",
+    "salad": "Salad",
+    "categories": "Categories",
+    "reset": "Reset",
+    "all": "All",
+    "done": "Done",
+    "with": "with",
+    "without": "no",
+    "veg": "Veggie",
+    "meat": "Meat",
+    "fish": "Fish",
+    "egg": "Egg",
+    "cheese": "Cheese",
+    "potato": "Potato",
+    "noodle": "Pasta",
+    "rice": "Rice"
+  },
+  "app": {
+    "name": "What to cook?",
+    "summary": "A random dish from your recipe list, with filters and a salad.",
+    "tile_name": "What to cook?",
+    "tile_example": "Tap to roll a dish",
+    "card_name": "What to cook?"
+  }
+}
