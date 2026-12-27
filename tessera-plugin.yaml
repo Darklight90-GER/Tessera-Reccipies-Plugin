@@ -1,0 +1,23 @@
+id: was_koche_ich
+version: 0.1.0
+api: "0.12"
+icon: calendar
+maintainer: local
+license: MIT
+stage: beta
+topics: [home, fun]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 24
+
+tiles:
+  - id: dish
+    name: tile_name
+    icon: calendar
+    sizes: { min: 1x1, max: 4x4 }
+    memory: 600
+    example: tile_example
+
+cards:
+  - { id: pick, name: card_name, wide: true }
